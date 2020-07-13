@@ -24,7 +24,7 @@ Navigates to url
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of opened session. Usage: ${Name of session} |
+| Session Name | Name of created session. Usage: ${Name of session} |
 | Url | URL of web site |
 | Wait Until Page Load | Waits until web page loaded |
 
