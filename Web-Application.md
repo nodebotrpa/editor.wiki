@@ -1,4 +1,4 @@
 # Web Application Automation
 
-[[#NewSession]]
+{{anchor|New Session}}
 ## New Session
