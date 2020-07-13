@@ -8,6 +8,7 @@ NodeBot RPA uses chromedriver to automate browsers.
 Open browser with a blank page
 
 | Parameter Name | Description |
+| --- | --- |
 | Browser | Supports only Chrome now |
 | Implicit | Wait time for trying to find any element |
 | Script | Wait time for executing a script |
