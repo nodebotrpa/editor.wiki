@@ -2,8 +2,8 @@
 NodeBot RPA uses chromedriver to automate browsers.
 
 ## Nodes
-[New Session](#new-session)
-[Navi](#navigate-to)
+* [New Session](#new-session)
+* [Navigate to URL](#navigate-to)
 
 ### New Session
 Open browser with a blank page
