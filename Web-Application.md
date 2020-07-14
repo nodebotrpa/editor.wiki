@@ -9,6 +9,12 @@ NodeBot RPA uses chromedriver to automate browsers.
 * [Alert](#alert)
 * [Set Element](#set-element)
 * [Window Actions](#window-actions)
+* [Set Title](#set-title)
+* [Switch Frame](#switch-frame)
+* [Switch Window](#switch-window)
+* [Get Window](#get-window)
+* [Execute Script](#execute-script)
+* [Take Screenshot](#take-screenshot)
 
 ### New Session
 Open browser with a blank page
@@ -80,4 +86,58 @@ Perform browser window related actions
 | Parameter Name | Description |
 | --- | --- |
 | Session Name | Name of created session. Usage: ${Name of session} |
-| Action | You can perform thesee actions, Close, Navigate Back, Navigate Forward, Maximize Window, Minimize Window, Full Screen and Refresh |
+| Action | You can perform these actions. Actions are Close, Navigate Back, Navigate Forward, Maximize Window, Minimize Window, Full Screen and Refresh |
+
+### Set Title
+Changes current window title
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Title | New window title |
+
+### Switch Frame
+Perform switch frame actions
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Action | Switch actions, Frame : Switch to frame given xpath. Parent Frame : Switch to parent of current frame. Default Content : Switch to content of current window |
+| Element | XPath of Frame |
+
+### Switch Window
+Perform switch window actions
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Action | Switch actions, Match Title, Next Window, Previous Window, First Window, Last Window |
+| Title| Title of target window. You can use wildcards like * or leave blank for empty title |
+
+### Get Window
+Gets Window title or url
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Action | Title or URL |
+| Result variable name | Specifies the variable name to assign the output. Output result is storing on local. |
+
+### Execute Script
+Executes javascript and returns result of script
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Script | Javascript code. Example : return document.readyState; |
+| Result variable name | Specifies the variable name to assign the output. Output result is storing on local. |
+
+
+### Take Screenshot
+Takes screenshot of window or web element
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Element | Xpath of element. If blank means window screenshot |
+| File Name | Save screenshot to file |
