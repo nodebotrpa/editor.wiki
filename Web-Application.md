@@ -8,6 +8,7 @@ NodeBot RPA uses chromedriver to automate browsers.
 * [Mouse](#mouse)
 * [Alert](#alert)
 * [Set Element](#set-element)
+* [Get Element](#get-element)
 * [Window Actions](#window-actions)
 * [Set Title](#set-title)
 * [Switch Frame](#switch-frame)
@@ -15,6 +16,8 @@ NodeBot RPA uses chromedriver to automate browsers.
 * [Get Window](#get-window)
 * [Execute Script](#execute-script)
 * [Take Screenshot](#take-screenshot)
+* [Scrape Table](#scrape-table)
+* [Extract Data](#extract-data)
 
 ### New Session
 Open browser with a blank page
@@ -80,6 +83,17 @@ Sets element value or attribute value. Use send keys to enter text, use this to 
 | Attribute | Attribute name |
 | Text | Value to set |
 
+### Get Element
+Gets element text, value or attribute values.
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Action | You can get text, value, attribute value, status (selected, enabled, displayed, exists) and count of element|
+| Element | XPath of web element |
+| Attribute | Attribute name |
+| Result variable name | Specifies the variable name to assign the output. Output result is storing on local. |
+
 ### Window Actions
 Perform browser window related actions
 
@@ -141,3 +155,25 @@ Takes screenshot of window or web element
 | Session Name | Name of created session. Usage: ${Name of session} |
 | Element | Xpath of element. If blank means window screenshot |
 | File Name | Save screenshot to file |
+
+### Scrape Table
+Scrapes table data. 
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Table | Xpath of table element |
+| Header | Xpath of table header element (Rest of table)|
+| Row | Xpath of table row element (Rest of table)|
+| Col | Xpath of table column element  (Rest of table)|
+| Is First Record Header? | Use first record as header |
+| Result Variable Name | Specifies the variable name to assign the output. Output result is storing on local |
+
+### Extract Data
+Extracts datas. 
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session. Usage: ${Name of session} |
+| Scrape Data | Scrape information. You can use Web Data Scraping tool result text. |
+| Result Variable Name | Specifies the variable name to assign the output. Output result is storing on local |
