@@ -1,0 +1,34 @@
+NodeBot RPA uses node-red as flow editor to automate processes
+
+## Installation
+1. Download [Node.js](https://nodejs.org/en/download/) and install it
+2. Install WebSocket module
+~~~
+npm install ws
+~~~
+3. [Install Node-Red](https://nodered.org/docs/getting-started/local#installing-with-npm)
+~~~
+npm install -g --unsafe-perm node-red
+~~~
+4. Run Node-Red and install NodeBot RPA nodes from manage palette menu
+5. If you want to install manually follow the below steps
+5.1 Start command line as administrator
+5.2 Run command
+~~~
+cd <node-red location>
+npm install <nodebot module>
+~~~
+
+## Run
+1. Start Node-red
+~~~
+node-red
+~~~
+You can access the editor by your browser at http://localhost:1880
+
+2. Run [BotConnect](https://github.com/nodebotrpa/connect)
+~~~
+cd <BotConnect location>
+node ws-ssl.js
+~~~
+3. Run [NodeBot Worker](https://github.com/nodebotrpa/bot)
