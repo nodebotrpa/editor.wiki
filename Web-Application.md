@@ -3,6 +3,7 @@ NodeBot RPA uses chromedriver to automate browsers.
 
 ## Nodes
 * [New Session](#new-session)
+* [Change Session](#change-session)
 * [Navigate to URL](#navigate-to)
 * [Send Keys](#send-keys)
 * [Mouse](#mouse)
@@ -31,12 +32,18 @@ Open browser with a blank page
 | Maximize | Maximizes the browser window |
 | Session Name | Assign a name to the session to use it later |
 
+### Change Session
+Switches to session
+
+| Parameter Name | Description |
+| --- | --- |
+| Session Name | Name of created session |
+
 ### Navigate To
 Navigates to url
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Url | URL of web site |
 | Wait Until Page Load | Waits until web page loaded |
 
@@ -45,7 +52,6 @@ Send keys to web element
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | XPath | XPath of web element |
 | Text | Text to be typed. You can use hotkeys between {} eg. {CTRL}. Use {NULL} to release hotkeys |
 | Clear | Clears web element text before typing |
@@ -56,7 +62,6 @@ Perform mouse actions
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | XPath | XPath of web element |
 | Action | Mouse action (move, click, double click, mouse down, mouse up) |
 | Button | Mouse button (left, right, middle) |
@@ -69,7 +74,6 @@ Perform alert popup window actions
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Action | Accept or dismiss alert. Use send keys action to enter text |
 | Text | Text result of alert |
 
@@ -78,7 +82,6 @@ Sets element value or attribute value. Use send keys to enter text, use this to 
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Element | XPath of web element |
 | Attribute | Attribute name |
 | Text | Value to set |
@@ -88,7 +91,6 @@ Gets element text, value or attribute values.
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Action | You can get text, value, attribute value, status (selected, enabled, displayed, exists) and count of element|
 | Element | XPath of web element |
 | Attribute | Attribute name |
@@ -99,7 +101,6 @@ Perform browser window related actions
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Action | You can perform these actions. Actions are Close, Navigate Back, Navigate Forward, Maximize Window, Minimize Window, Full Screen and Refresh |
 
 ### Set Title
@@ -107,7 +108,6 @@ Changes current window title
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Title | New window title |
 
 ### Switch Frame
@@ -115,7 +115,6 @@ Perform switch frame actions
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Action | Switch actions, Frame : Switch to frame given xpath. Parent Frame : Switch to parent of current frame. Default Content : Switch to content of current window |
 | Element | XPath of Frame |
 
@@ -124,7 +123,6 @@ Perform switch window actions
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Action | Switch actions, Match Title, Next Window, Previous Window, First Window, Last Window |
 | Title| Title of target window. You can use wildcards like * or leave blank for empty title |
 
@@ -133,7 +131,6 @@ Gets Window title or url
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Action | Title or URL |
 | Result variable name | Specifies the variable name to assign the output. Output result is storing on local. |
 
@@ -142,7 +139,6 @@ Executes javascript and returns result of script
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Script | Javascript code. Example : return document.readyState; |
 | Result variable name | Specifies the variable name to assign the output. Output result is storing on local. |
 
@@ -152,7 +148,6 @@ Takes screenshot of window or web element
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Element | Xpath of element. If blank means window screenshot |
 | File Name | Save screenshot to file |
 
@@ -161,7 +156,6 @@ Scrapes table data.
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Table | Xpath of table element |
 | Header | Xpath of table header element (Rest of table)|
 | Row | Xpath of table row element (Rest of table)|
@@ -174,6 +168,5 @@ Extracts datas.
 
 | Parameter Name | Description |
 | --- | --- |
-| Session Name | Name of created session. Usage: ${Name of session} |
 | Scrape Data | Scrape information. You can use Web Data Scraping tool result text. |
 | Result Variable Name | Specifies the variable name to assign the output. Output result is storing on local |
