@@ -36,5 +36,6 @@ Deletes variable
 | Dataset | Dataset variable name |
 | Overwrite | Overwrite existing file |
 | Append | Append to file |
+| Enclose Quote | Cells will be enclosed with double quotes |
 | Add Header | Write header |
 | Delimeter | Delimeter character |
