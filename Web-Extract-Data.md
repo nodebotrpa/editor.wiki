@@ -7,7 +7,7 @@ New Session node allows you to open a blank browser
 #### 3. Add a Web Navigate to node
 Navigate to node allows you to navigate a url. Enter https://mufubu.com/collections/jewellery to URL field.
 #### 4. Add a Web Extract Data node
-Extract Data node allows you to extract data. Enter {"row":"//body[1]/div[3]/div[1]/div[3]/div[3]/div[1]/div[4]/div","header":["Name","Present Price"],"column":["div[2]/a[1]/h3[1]","div[2]/div[1]/div[1]/span[1]"]} to Scrape Data field. You can use Bot application to get this scraping information. Enter ProductList to result variable field.
+Extract Data node allows you to extract data. Enter {"row":"//body[1]/div[3]/div[1]/div[3]/div[3]/div[1]/div[4]/div","header":["Name","Present Price"],"column":["div[2]/a[1]/h3[1]","div[2]/div[1]/div[1]/span[1]"]} to Scrape Data field. You can use [Web Extract Tool](https://github.com/nodebotrpa/bot/wiki/Web-Data-Scraping) to get this information. Enter ProductList to result variable field.
 #### 5. Add a Write DS to Text File node
 Write to text file node allows you to write dataset to text file. Enter filename location to filename field and enter ProductList to Dataset field.
 #### 6. Add Web Window Action node
