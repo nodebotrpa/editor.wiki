@@ -4,6 +4,7 @@
 * [Set Variable](#set-variable)
 * [Get Variable](#get-variable)
 * [Delete Variable](#delete-variable)
+* [Write Dataset to Text File](#write-dataset-to-text-file)
 
 ### Set Variable
 Creates variable and sets value
@@ -27,3 +28,13 @@ Deletes variable
 | Parameter Name | Description |
 | --- | --- |
 | Variable| Name of variable |
+
+## Write Dataset to Text File
+| Parameter Name | Description |
+| --- | --- |
+| Filename | Filename that you want to write |
+| Dataset | Dataset variable name |
+| Overwrite | Overwrite existing file |
+| Append | Append to file |
+| Add Header | Write header |
+| Delimeter | Delimeter character |
