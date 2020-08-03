@@ -8,3 +8,4 @@ Click to learn how to [installation and run](https://github.com/nodebotrpa/edito
 ## Automation Activities
 * [Programming](https://github.com/nodebotrpa/editor/wiki/Programming)
 * [Web Application](https://github.com/nodebotrpa/editor/wiki/Web-Application)
+* Keyboard & Mouse - In progress
