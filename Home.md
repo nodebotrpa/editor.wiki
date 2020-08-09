@@ -7,5 +7,5 @@ Click to learn how to [installation and run](https://github.com/nodebotrpa/edito
 
 ## Automation Activities
 * [Programming](https://github.com/nodebotrpa/editor/wiki/Programming)
+* [Keyboard&Mouse](https://github.com/nodebotrpa/editor/wiki/Keyboard-And-Mouse)
 * [Web Application](https://github.com/nodebotrpa/editor/wiki/Web-Application)
-* Keyboard & Mouse - In progress
