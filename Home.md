@@ -8,4 +8,5 @@ Click to learn how to [installation and run](https://github.com/nodebotrpa/edito
 ## Automation Activities
 * [Programming](https://github.com/nodebotrpa/editor/wiki/Programming)
 * [Keyboard&Mouse](https://github.com/nodebotrpa/editor/wiki/Keyboard-And-Mouse)
+* [Clipboard](https://github.com/nodebotrpa/editor/wiki/Clipboard)
 * [Web Application](https://github.com/nodebotrpa/editor/wiki/Web-Application)
