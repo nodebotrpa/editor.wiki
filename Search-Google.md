@@ -70,6 +70,8 @@ return msg;
 Add Switch node. Enter flow.counter to property field. if <= flow.max go to step 6 and if > flow.max continue 
 #### 17. Close browser
 Add Window Action node and choose close action.
+#### 18. Handle Exception
+Add Catch node to handle videos in search list. Choose selected nodes and select Get Title node. Link this node to increase counter, step 15.
 
 ### Deploy and Run
 Connect all nodes by dragging between nodes. Click Deploy button and Click inject node to run.
