@@ -22,6 +22,7 @@ NodeBot RPA uses chromedriver to automate browsers.
 
 ## Samples
 [Data Extract](https://github.com/nodebotrpa/editor/wiki/Web-Extract-Data)
+[Search Google](https://github.com/nodebotrpa/editor/wiki/Search-Google)
 
 ### New Session
 Open browser with a blank page
