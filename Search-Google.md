@@ -1,5 +1,5 @@
 This tutorial introduces NodeBot RPA and creates a flow that demonstrates search a keywork on google.com and writing to csv file.
-## How to extract data
+## How to Search keyword on Google and save result to file.
 #### 1. Add an inject node
 #### 2. Open a blank browser
 Add a Web New Session node
