@@ -25,6 +25,8 @@ NodeBot RPA uses chromedriver to automate browsers.
 
 [Search Google](https://github.com/nodebotrpa/editor/wiki/Search-Google)
 
+[How To Attach A Running Chrome Instance](https://github.com/nodebotrpa/editor/wiki/How-To-Attach-a-Running-Chrome)
+
 ### New Session
 Open browser with a blank page
 
